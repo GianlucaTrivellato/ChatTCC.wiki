@@ -3,7 +3,7 @@
 ![image](https://github.com/user-attachments/assets/fde2df3b-816b-49cd-a5e8-cbd20a68883a)
 
 # GCS V1.0
-[ChatTCC_GCS_V1.0.pdf](https://github.com/user-attachments/files/16737171/ChatTCC_GCS_V1.0.pdf)
+[ChatTCC_GCS_V1.0.pdf](https://github.com/user-attachments/files/16737193/ChatTCC_GCS_V1.0.pdf)
 
 # Versões anteriores
 
