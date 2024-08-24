@@ -1,8 +1,8 @@
-Canvas V1.1
+# Canvas V1.1
 [Canvas - Chat TCC V1.1.pptx](https://github.com/user-attachments/files/16737167/Canvas.-.Chat.TCC.V1.1.pptx)
 ![image](https://github.com/user-attachments/assets/fde2df3b-816b-49cd-a5e8-cbd20a68883a)
 
-GCS V1.0
+# GCS V1.0
 [ChatTCC_GCS_V1.0.pdf](https://github.com/user-attachments/files/16737171/ChatTCC_GCS_V1.0.pdf)
 
 Canvas V1.0
