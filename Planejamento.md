@@ -18,17 +18,3 @@
 [ChatTCC_ESOS_ V1.2.pdf](https://github.com/user-attachments/files/17174737/ChatTCC_ESOS_.V1.2.pdf)
 
 
-# Versões anteriores
-
-Canvas V1.0
-[Canvas - Chat TCC V1.0.pptx](https://github.com/user-attachments/files/16737165/Canvas.-.Chat.TCC.V1.0.pptx)
-![image](https://github.com/user-attachments/assets/bf25a72d-b743-4ebc-a553-88c4bccc5c6d)
-
-Plano de Projeto V1.2
-[ChatTCC_Plano de Projeto_V1.2.pdf](https://github.com/user-attachments/files/17174733/ChatTCC_Plano.de.Projeto_V1.2.pdf)
-
-ESOS V1.0
-[ChatTCC_ESOS_ V1.0.pdf](https://github.com/user-attachments/files/17174744/ChatTCC_ESOS_.V1.0.pdf)
-
-
-
