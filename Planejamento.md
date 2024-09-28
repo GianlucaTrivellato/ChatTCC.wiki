@@ -12,10 +12,11 @@
 [ChatTCC_Plano de Projeto_V1.3.pdf](https://github.com/user-attachments/files/17174730/ChatTCC_Plano.de.Projeto_V1.3.pdf)
 
 # LPS V1.0
-[ChatTcc_LPS_V1.0.pdf](https://github.com/user-attachments/files/17174734/ChatTcc_LPS_V1.0.pdf)
+[ChatTCC_LPS_V1.0.pdf](https://github.com/user-attachments/files/17174759/ChatTCC_LPS_V1.0.pdf)
 
 # ESOS V1.2
 [ChatTCC_ESOS_ V1.2.pdf](https://github.com/user-attachments/files/17174737/ChatTCC_ESOS_.V1.2.pdf)
+
 
 # Versões anteriores
 
