@@ -1,5 +1,3 @@
-# Plano de Gestão de Configuração de Software GCS
-
 ## Escopo do Plano
 
 O Plano de Gerenciamento de Configuração descreve todas as atividades do Gerenciamento
