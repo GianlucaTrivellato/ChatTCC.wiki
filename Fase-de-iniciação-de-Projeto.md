@@ -1,5 +1,3 @@
-# Fase de Iniciação
-
 ## Justificativa para o projeto
 
 objetivo do projeto é projetar uma IA para auxiliar os alunos em pesquisas cientificas para a
